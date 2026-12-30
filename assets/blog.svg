@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="110" viewBox="0 0 410 110" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <title>Bocchi · 支持多人投稿和 Markdown 写作的博客</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#ffe6ef"/></linearGradient>
+    <linearGradient id="paint" x2=".37" y2="1"><stop stop-color="#ffc1d7"/><stop offset="1" stop-color="#fb79a6"/></linearGradient>
+  </defs>
+  <rect x="3.5" y="3" width="403" height="103" rx="14" fill="url(#bg)" stroke="#ffd1e2"/>
+  <g transform="translate(302 7) scale(.93)">
+    <ellipse cx="50" cy="89" rx="28" ry="3" fill="#fb79a6" opacity=".16"/>
+    <path d="M5 71A46 46 0 0 1 85 25" stroke="#fb79a6" stroke-width="1.4" fill="none" opacity=".4" stroke-dasharray="3 5"/>
+    <g transform="rotate(10 50 50)" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M29 20H77V83H29Q19 83 19 73V29Q19 20 29 20Z" stroke="#db698c" stroke-width="3" fill="#ffe4ee"/>
+  <path d="M70 68H29Q17 68 21 77Q22 81 29 81H75V68Z" fill="#fff" stroke="#dc729a" stroke-width="1.6"/>
+  <path d="M28 75H71" stroke="#f9c1d4" stroke-width="2"/>
+  <path d="M19 74Q19 66 29 66H76V13H29Q19 13 19 23Z" fill="url(#paint)" stroke="#e97ba2" stroke-width="2"/>
+  <path d="M31 14V65" stroke="#dc688f" stroke-width="1.8"/><path d="M25 24V58" stroke="white" opacity=".6" stroke-width="3"/>
+  <path d="M40 71h11v18l-5.5-4-5.5 4Z" fill="#e95687"/>
+  <path d="M51 33C41 23 31 38 51 49C70 37 61 23 51 33" fill="#fff"/>
+  <g transform="rotate(18 76 48)"><path d="M72 23h11V65l-5.5 14L72 65Z" fill="#fff8ed" stroke="#b66d72" stroke-width="1.6"/>
+  <path d="M72 31H83V65H72Z" fill="#ffc256"/><path d="M75 34V62" stroke="#fff0ac" stroke-width="2"/>
+  <path d="M72 26v-4a5.5 5.5 0 0 1 11 0v4Z" fill="#f38092" stroke="#bf627a" stroke-width="1.6"/>
+  <path d="M72 28.5h11" stroke="#94badf" stroke-width="4"/><path d="M75 71l2.5 8 2.5-8Z" fill="#77496b"/></g></g>
+    <path transform="translate(6 65) scale(0.7)" fill="#fb79a6" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z"/><path transform="translate(89 16) scale(0.9)" fill="#ffcd57" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z"/><path transform="translate(95 73) scale(0.6)" fill="#ffffff" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z"/><path transform="translate(17 8) scale(0.5)" fill="#ffffff" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z"/>
+  </g>
+  <text x="21" y="46" font-weight="700" font-size="20" fill="#1c314b">Bocchi<tspan dx="7" dy="-2" font-weight="500" font-size="16" fill="#fb79a6" font-family="Segoe UI Symbol, Arial, sans-serif">↗</tspan></text>
+  <text x="21" y="75" font-size="14.3" fill="#445570">支持多人投稿和 Markdown 写作的博客</text>
+</svg>
