@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center">你好，我是 <strong>QXR0</strong> 👋　平时用 Java 写后端，最近在做任务调度和 AI Agent。</p>
+<p align="center">你好，我是 <strong>QXR0</strong> 👋　</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/java-dark.svg"><img src="./assets/java.svg" alt="Java 21"></picture>
